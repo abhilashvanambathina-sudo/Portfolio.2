@@ -1,0 +1,145 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+body {
+    scroll-behavior: smooth;
+}
+
+/* Sticky Header */
+header {
+    position: sticky;
+    top: 0;
+    background: #111;
+    color: white;
+    padding: 15px 40px;
+    display: flex;
+    justify-content: space-between;
+    z-index: 1000;
+}
+
+header nav a {
+    color: white;
+    margin-left: 20px;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+header nav a:hover {
+    color: #00adb5;
+}
+
+/* Hero Section */
+.hero {
+    text-align: center;
+    padding: 60px 20px;
+    background: linear-gradient(to right, #00adb5, #393e46);
+    color: white;
+}
+
+.hero img {
+    width: 150px;
+    border-radius: 50%;
+    border: 4px solid white;
+    margin-bottom: 15px;
+}
+
+/* Sections */
+.section {
+    padding: 60px 10%;
+    text-align: center;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.section.show {
+    opacity: 1;
+    transform: translateY(0);
+}
+
+.section h2 {
+    margin-bottom: 30px;
+    color: #222;
+}
+
+/* Cards */
+.card {
+    padding: 20px;
+    width: 250px;
+    border-radius: 12px;
+    box-shadow: 0 10px 20px rgba(0,0,0,0.1);
+    transition: transform 0.3s;
+    font-weight: bold;
+}
+
+.card {
+    background: white;
+    padding: 20px;
+    width: 250px;
+    border-radius: 10px;
+    box-shadow: 0 10px 20px rgba(0,0,0,0.1);
+    transition: transform 0.3s;
+}
+
+.card:hover {
+    transform: scale(1.05);
+}
+.cards {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 25px;
+    flex-wrap: wrap;
+}
+
+/* Footer */
+footer {
+    background: #111;
+    color: white;
+    text-align: center;
+    padding: 15px;
+}
+/* Skill colors */
+#skills .card:nth-child(1) {
+    background: #ffe4e1; /* HTML - light pink */
+}
+
+#skills .card:nth-child(2) {
+    background: #e0f7fa; /* CSS - light cyan */
+}
+
+#skills .card:nth-child(3) {
+    background: #fff9c4; /* JavaScript - light yellow */
+}
+
+#skills .card:nth-child(4) {
+    background: #e8f5e9; /* React - light green */
+}
+
+#skills .card:nth-child(5) {
+    background: #ede7f6; /* Git & GitHub - light violet */
+}
+/* Academic information colors */
+#education .card:nth-child(1) {
+    background: #e3f2fd; /* BCA - light blue */
+}
+
+#education .card:nth-child(2) {
+    background: #fce4ec; /* Intermediate - light rose */
+}
+
+#education .card:nth-child(3) {
+    background: #f1f8e9; /* SSC - light lime */
+}
+.card:hover {
+    transform: scale(1.05);
+    box-shadow: 0 15px 30px rgba(0,0,0,0.2);
+}
+/* Projects section color */
+#projects .card {
+    background: #e1f5fe; /* light sky blue */
+}
